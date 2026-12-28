@@ -1,0 +1,11 @@
+# build output (generated)
+app/Radon AI.html
+desktop/app.html
+desktop/obj/
+desktop/bin/
+desktop/publish/
+*.exe
+*.dll
+*.pdb
+.DS_Store
+Thumbs.db
